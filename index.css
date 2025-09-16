@@ -1,0 +1,429 @@
+{
+    /* padding: 0; */
+    /* margin: 0; */
+    /* box-sizing: border-box; */
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.abi{
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    height: 600px;
+    top: 0;
+
+}
+.abi img{
+    position: absolute;
+    z-index: 5;
+    width: 100%;
+    top: 0;
+    height: 800px;
+}
+.abi1{
+    position: absolute;
+    z-index: 5;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: white;
+    left: 70px;
+    width: 1000px;
+    height: 60px;
+    margin-top: 40px;
+    /* align-items: center; */
+    margin: 12px;
+}
+    
+
+.abi1 button{
+    height: 70px;
+    width: 200px;
+    background-color: orange;
+    border-radius: 10px;
+    border: none;
+}
+.abi2{
+    position: absolute;
+    z-index: 5;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 200px;
+    margin-top: 400px;
+    left: 30px;
+
+
+}
+.one{
+    width: 500px;
+    height: 200px;
+    /* margin-top: 10px; */
+    
+   
+}
+.one h1{
+    color: white;
+    font-size: 3rem;
+    font-weight: 900;
+}
+.one p{
+    color: white;
+}
+.one input{
+    height: 40px;
+    width: 500px;
+    border: none;
+}
+
+.two img{
+    width: 600px;
+    height: auto;
+    margin-top: 30px;
+    
+}
+.div2{
+    display: flex;
+    flex-direction: row;
+    margin-top: 300px;
+    justify-content: space-evenly;
+    gap: 90px;
+    width: 100%;
+}
+.abi3 img{
+    height: auto;
+    width: 600px;
+}
+.abi4{
+    height: 600px;
+    width: 500px;
+    align-items: center;
+    /* justify-content: center; */
+    /* gap: 30px; */
+    display: flex;
+    flex-direction: column;
+}
+  .abi5 hr{
+    width: 100px;
+    height: 5px;
+    background-color: orange;
+    border: none;   
+}
+.abi4 button{
+    height: 50px;
+    width: 200px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background-color: orange;
+    &:hover{
+        background-color: rgb(61, 59, 59);
+        color: white;
+    }
+}
+.abi5 h1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 3rem;
+    font-weight: 600;
+}
+.abi6{
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+gap: 40px;
+margin-top: 50px;
+width: 800px;
+height: 200px;
+background-color:white;
+padding: 100px;
+border: 10px solid white;
+margin: 100px;
+float: left;
+box-shadow: 5px 5px 10px black;
+
+
+}
+.abi6 img{
+    height: 250px;
+    width:700px;
+    margin: 0;
+    padding: 0;
+    
+}
+.abi7{
+    width: 600px;
+}
+.abi8{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 100px;
+}
+.abi8 button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: orange;
+    color: white;
+
+}
+.div4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 100px;
+    margin-top: 50px;
+    width: 800px;
+    height: 200px;
+    background-color:white;
+    padding: 100px;
+    border: 10px solid white;
+    margin: 100px;
+    float: left;
+    box-shadow: 5px 5px 10px black;
+}
+.div4 img{
+    height: 250px;
+    width: 700px;
+}
+.paro2{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 100px;
+
+}
+.paro2 button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: orange;
+    color: white;
+
+}
+.paro1{
+    width: 600px;
+}
+.div5{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 50px;
+    width: 800px;
+    height: 200px;
+    background-color:white;
+    padding: 100px;
+    border: 10px solid white;
+    margin: 100px;
+    float: left;
+    box-shadow: 5px 5px 10px black;
+}
+.div5 img{
+    height: 250px;
+    width:700px;
+    margin: 0;
+    padding: 0;
+    
+}
+.par3{
+    width: 700px;
+}
+.paro4{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 100px;
+}
+.paro4 button{
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    background-color: orange;
+    color: white;
+
+}
+.paro6{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding: 50px;
+}
+.for img{
+    width: 300px;
+    height: 300px;
+    
+}
+.fot img{
+    width: 300px;
+    height: 300px;
+}
+.fod img{ 
+    width: 300px;
+    height: 300px;
+}
+.div6{
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.div6 h1{
+    font-size: 3rem;
+
+}
+.div6 hr{
+    height: 10px;
+    width: 200px;
+    background-color: orange;
+}
+.for{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    width: 300px;
+}
+.fot{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    width: 300px;
+
+}
+.fod{
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    width: 300px;
+}
+.for button{
+    height: 60px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+    font-size: 1rem;
+    &:hover{
+        background-color: white;
+        color: black;
+    }
+}
+.rr button{
+    width: 200px;
+    height: 50px;
+    &:hover{
+        background-color: #555;
+    }
+}
+.fot button{
+    
+    height: 60px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+    font-size: 1rem;
+    &:hover{
+        background-color: white;
+        color: black;
+    }
+
+}
+.rd button{
+    width: 200px;
+    height: 50px;
+    &:hover{
+        background-color: #555;
+    }
+
+}
+.fod button{
+    height: 60px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+    font-size: 1rem;
+    &:hover{
+        background-color: white;
+        color: black;
+    }
+
+}
+.rf button{
+    width: 200px;
+    height: 50px;
+    &:hover{
+        background-color: #555;
+    }
+
+}
+.dib1{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+.dib1 h1{
+    font-size: 2.5rem;
+}
+.dib2{
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 50px;
+    width: 800px;
+    height: 200px;
+    background-color:white;
+    padding: 100px;
+    border: 10px solid white;
+    margin: 100px;
+    float: left;
+    box-shadow: 5px 5px 10px black;
+    position: relative;
+
+}
+
+.dib2 p{
+    width: 400px;
+    height: auto;
+    text-align: justify;
+}
+.dib2 img{
+    position: absolute;
+    right: 800px;
+    bottom: 200px;
+
+    
+}
+.fig{
+    position: absolute;
+    bottom: 100px;
+    right: 200px;
+}
+.fig h1{
+    font-size: 3rem;
